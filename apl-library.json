@@ -1,0 +1,20 @@
+{
+  "name": "dagster_sling",
+  "package": "dagster-sling",
+  "version": "1.0.0",
+  "title": "مكتبة dagster_sling — مكتبة dagster_sling للغة APL للغة APL",
+  "description": "مكتبة dagster_sling للغة APL. كلمات عربية للغة APL تلف حزمة dagster_sling.",
+  "entry": "dagster_sling_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dagster-sling"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dagster_sling"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dagster_sling"
+}
